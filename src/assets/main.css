@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+:root {
+  --ui-primary: white;
+  --ui-bg: #090909;
+}
+
+.highlighted {
+  @apply border-4 border-dashed rounded-lg border-secondary;
+}
+

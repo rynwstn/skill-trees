@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.vitest.tsbuildinfo",
+    "lib": [],
+    "types": [
+      "node",
+      "jsdom"
+    ]
+  },
+  "include": [
+    "tests",
+    "env.d.ts"
+  ],
+  "exclude": []
+}
